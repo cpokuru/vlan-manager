@@ -1,0 +1,452 @@
+[
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.MACAddrOffSet",
+    "param_name": "MACAddrOffSet",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.PriorityTagging",
+    "param_name": "PriorityTagging",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_BaseInterface",
+    "param_name": "X_RDK_BaseInterface",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.1.EthernetPriorityMark",
+    "param_name": "EthernetPriorityMark",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.1.SKBPort",
+    "param_name": "SKBPort",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.2.EthernetPriorityMark",
+    "param_name": "EthernetPriorityMark",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.2.SKBPort",
+    "param_name": "SKBPort",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Marking.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_MarkingNumberOfEntries",
+    "param_name": "X_RDK_MarkingNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "auto",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.1.X_RDK_Refresh",
+    "param_name": "X_RDK_Refresh",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.MACAddrOffSet",
+    "param_name": "MACAddrOffSet",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.PriorityTagging",
+    "param_name": "PriorityTagging",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_BaseInterface",
+    "param_name": "X_RDK_BaseInterface",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.1.EthernetPriorityMark",
+    "param_name": "EthernetPriorityMark",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.1.SKBPort",
+    "param_name": "SKBPort",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.2.EthernetPriorityMark",
+    "param_name": "EthernetPriorityMark",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.2.SKBPort",
+    "param_name": "SKBPort",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Marking.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_MarkingNumberOfEntries",
+    "param_name": "X_RDK_MarkingNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "auto",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.Link.2.X_RDK_Refresh",
+    "param_name": "X_RDK_Refresh",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.Link.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.LinkNumberOfEntries",
+    "param_name": "LinkNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet",
+    "source": "auto",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.LastChange",
+    "param_name": "LastChange",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.TPID",
+    "param_name": "TPID",
+    "data_type": "unsignedInt",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.VLANID",
+    "param_name": "VLANID",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.1.X_RDK_BaseInterface",
+    "param_name": "X_RDK_BaseInterface",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.1",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.LastChange",
+    "param_name": "LastChange",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.TPID",
+    "param_name": "TPID",
+    "data_type": "unsignedInt",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.VLANID",
+    "param_name": "VLANID",
+    "data_type": "int",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTermination.2.X_RDK_BaseInterface",
+    "param_name": "X_RDK_BaseInterface",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDK_Ethernet.VLANTermination.2",
+    "source": "xml",
+    "xml_file": "RdkVlanManager.xml"
+  },
+  {
+    "dm_path": "Device.X_RDK_Ethernet.VLANTerminationNumberOfEntries",
+    "param_name": "VLANTerminationNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.X_RDK_Ethernet",
+    "source": "auto",
+    "xml_file": "RdkVlanManager.xml"
+  }
+]
